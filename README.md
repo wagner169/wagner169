@@ -55,7 +55,6 @@ Quantitative research involving 210 employees, PLS-SEM, confirmatory factor anal
 ## Education & Recognition
 
 - Master of Data Analytics — University of Niagara Falls Canada (in progress).
-- President's Academic Distinction List — Fall 2026.
 - Academic background in Business Intelligence, Data Science, and Supply Chain Management.
 
 ## Connect

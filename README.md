@@ -22,6 +22,7 @@ Currently pursuing a Master of Data Analytics at the University of Niagara Falls
 
 | Project | Technologies | Results |
 |---|---|---|
+| [PlusBot Healthcare Automation](https://github.com/wagner169/plusbot-healthcare-automation) | Python, Flask, MySQL, Docker, Rule-Based Automation | Commercial product / 22,685 historical monthly messages |
 | [Chest X-Ray Classification](https://github.com/wagner169/chest-xray-classification) | PyTorch, CNN, Computer Vision, Explainable AI | 95.8% reported validation accuracy |
 | [Yelp Restaurant Intelligence](https://github.com/wagner169/yelp-restaurant-intelligence) | PySpark, Databricks, NLP, TF-IDF, ALS, MLflow | 4.72M prepared reviews / 85.22% test accuracy |
 
@@ -34,10 +35,10 @@ Currently pursuing a Master of Data Analytics at the University of Niagara Falls
 Developing and deploying AI-powered automation solutions, conversational systems, business integrations, and cloud infrastructure.
 
 - Healthcare workflow automation.
-- WhatsApp API integration.
+- Web-based patient portal and historical WhatsApp integration.
 - Containerized backend architecture.
 - Operational data analytics.
-- Over 22,000 chatbot messages processed in October 2026.
+- 22,685 messages processed during October 2026, before migration to the current web channel.
 
 [NeuraForge Solutions](https://neuraforgesolutions.com/)
 
